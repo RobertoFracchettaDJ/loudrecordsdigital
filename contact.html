@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — LoudrecordsDigital</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a class='brand' href='/'>
+        <img src="assets/img/logo.jpg" alt="LoudrecordsDigital logo" />
+        <div class="brand-name"><span>Loudrecords</span>Digital</div>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="nav-links" id="site-nav">
+        <a href='/'>Home</a>
+        <a href='/catalog'>Catalog</a>
+        <a href='/team'>The Team</a>
+        <a href='/label'>Label</a>
+        <a href='/radios'>Radios</a>
+        <a href='/playlists'>Playlists</a>
+        <a class='active' href='/contact'>Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="wrap page-hero">
+    <p class="kicker">Write</p>
+    <h1>Contact</h1>
+    <p class="lede">Booking, demos, licensing, press. Fill in the form and the message reaches the label. No local mail app needed.</p>
+  </div>
+
+  <section>
+    <div class="wrap contact-grid" style="display:grid;grid-template-columns:1fr 1fr;gap:28px">
+      <form action='/thanks' class='form' method='POST' name='contatti'>
+        <input type="hidden" name="form-name" value="contatti" />
+        <p class="hp">
+          <label>Leave blank <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+        </p>
+        <input type="text" name="nome" placeholder="Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <select name="motivo">
+          <option>Demo / new release</option>
+          <option>DJ booking</option>
+          <option>Licensing</option>
+          <option>Press / playlist</option>
+          <option>Other</option>
+        </select>
+        <textarea name="messaggio" placeholder="Message" required></textarea>
+        <button class="btn btn-primary" type="submit">Send</button>
+      </form>
+      <div>
+        <p class="kicker">Listen</p>
+        <h2 style="margin:10px 0 16px">Platforms</h2>
+        <p><a href="https://open.spotify.com/artist/3gqqIclVFGzTsKevS419iT" target="_blank" rel="noopener">Spotify — Roberto Fracchetta DJ</a></p>
+        <p style="margin-top:8px"><a href="https://open.spotify.com/playlist/5sbONO1I7Ky6G0NZviCDAz" target="_blank" rel="noopener">Weekly Dance Hits playlist</a></p>
+        <p style="margin-top:8px"><a href="https://music.apple.com/artist/roberto-fracchetta-dj/281544387" target="_blank" rel="noopener">Apple Music</a></p>
+        <p style="margin-top:8px"><a href="https://www.deezer.com/artist/3079191" target="_blank" rel="noopener">Deezer</a></p>
+        <p style="margin-top:8px"><a href="https://www.junodownload.com/artists/Roberto+Fracchetta+DJ/" target="_blank" rel="noopener">Juno Download</a></p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap foot">
+      <div>© 2026 LoudrecordsDigital · All rights reserved</div>
+      <div class="foot-links">
+        <a href='/catalog'>Catalog</a>
+        <a href='/team'>The Team</a>
+        <a href='/radios'>Radios</a>
+        <a href='/playlists'>Playlists</a>
+        <a href='/contact'>Contact</a>
+        <a href="https://open.spotify.com/artist/3gqqIclVFGzTsKevS419iT" target="_blank" rel="noopener">Spotify</a>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/nav.js"></script>
+</body>
+</html>
